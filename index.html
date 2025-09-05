@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Learning About Position Property In CSS</title>
+    <style>
+        div{
+            right:30px;
+            border: 2px solid black;
+        }
+       div.absolute{
+            position: absolute;
+            top: 100px;
+            left: 200px;
+            background-color: lightblue;
+        }
+        div.fixed{
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: lightgreen;
+        }
+        div.sticky{
+            position: sticky;
+            top: 0;
+            background-color: lightcoral;
+        }
+       
+    </style>
+</head>
+<body>
+    <!--change the position to show difference
+    static
+    relative
+    absolute
+    fixed
+    sticky
+    -->
+    <h2>Position</h2>
+    <div>
+        Div with no position property
+    </div>
+    <div class="sticky">
+        Div with sticky position property
+    </div>
+    <div class="absolute">
+        This div element has position: absolute
+    </div>
+    <div class="fixed">
+        Div with fixed position property
+    </div>
+</body>
+</html>
